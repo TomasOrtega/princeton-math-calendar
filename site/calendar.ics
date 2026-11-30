@@ -5,7 +5,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Princeton Math — Speakers & Talks
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Chao Li — TBA
+SUMMARY:Chao Li — Holomorphicity and sharp systolic estimates for stable
+  minimal surfaces
 DTSTART:20261204T211000Z
 DTEND:20261204T220000Z
 DTSTAMP:20261204T211000Z
@@ -52,7 +53,8 @@ DESCRIPTION:Speaker: Mihai Cucuringu\, UCLA
 LOCATION:Fine Hall 214
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Diana Halikias — TBA
+SUMMARY:Diana Halikias — Data-efficient matrix recovery and operator lea
+ rning
 DTSTART:20261202T171000Z
 DTEND:20261202T181000Z
 DTSTAMP:20261202T171000Z
@@ -80,7 +82,7 @@ DESCRIPTION:Speaker: Zhenghui Li\, IAS
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Inhyeok Choi — TBA
+SUMMARY:Inhyeok Choi — Counting from the north-south dynamics
 DTSTART:20261201T213000Z
 DTEND:20261201T223000Z
 DTSTAMP:20261201T213000Z
@@ -99,7 +101,7 @@ DESCRIPTION:Speaker: Christian Klevdel\, University of California\, San Di
 LOCATION:Fine Hall 110
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Robert Burklund — TBA
+SUMMARY:Robert Burklund — gnemes
 DTSTART:20261130T203000Z
 DTEND:20261130T213000Z
 DTSTAMP:20261130T203000Z
@@ -117,7 +119,7 @@ DESCRIPTION:Speaker: Anne Larsen\, MIT
 LOCATION:Fine Hall 322
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zhouli Xu — TBA
+SUMMARY:Zhouli Xu — Motivic and equivariant generating hypotheses
 DTSTART:20261203T180000Z
 DTEND:20261203T190000Z
 DTSTAMP:20261203T180000Z
@@ -154,7 +156,7 @@ DESCRIPTION:Speaker: Tianyi Zheng\, UCSD
 LOCATION:Fine Hall 224
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Qiuyu Ren — TBA
+SUMMARY:Qiuyu Ren — Some Constructions of Cosmetic Surgeries
 DTSTART:20261203T213000Z
 DTEND:20261203T223000Z
 DTSTAMP:20261203T213000Z
@@ -163,7 +165,8 @@ DESCRIPTION:Speaker: Qiuyu Ren\, Stanford University
 LOCATION:Fine Hall 314
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Saket Shah — TBA
+SUMMARY:Saket Shah — New examples of hyperholomorphic vector bundles on 
+ hyperkähler manifolds and their applications
 DTSTART:20261201T200000Z
 DTEND:20261201T210000Z
 DTSTAMP:20261201T200000Z
