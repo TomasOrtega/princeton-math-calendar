@@ -69,7 +69,7 @@ DTEND:20261202T223000Z
 DTSTAMP:20261202T213000Z
 UID:event19612+0@math.princeton.edu
 DESCRIPTION:Speaker: Jeremy Avigad\, Carnegie Mellon
-LOCATION:Fine Hall 314
+LOCATION:McDonnell Hall A01
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zhenghui Li — C_{st}-conjecture for compactly supported proetale
@@ -82,15 +82,6 @@ DESCRIPTION:Speaker: Zhenghui Li\, IAS
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Inhyeok Choi — Counting from the north-south dynamics
-DTSTART:20261201T213000Z
-DTEND:20261201T223000Z
-DTSTAMP:20261201T213000Z
-UID:event19601+0@math.princeton.edu
-DESCRIPTION:Speaker: Inhyeok Choi\, KIAS
-LOCATION:Fine Hall 314
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Christian Klevdel — Ax-Lindemann for local Shimura varieties
 DTSTART:20261203T203000Z
 DTEND:20261203T213000Z
@@ -99,24 +90,6 @@ UID:event19596+0@math.princeton.edu
 DESCRIPTION:Speaker: Christian Klevdel\, University of California\, San Di
  ego
 LOCATION:Fine Hall 110
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Robert Burklund — gnemes
-DTSTART:20261130T203000Z
-DTEND:20261130T213000Z
-DTSTAMP:20261130T203000Z
-UID:event19590+0@math.princeton.edu
-DESCRIPTION:Speaker: Robert Burklund\, University of Copenhagen
-LOCATION:Fine Hall 224
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Anne Larsen — Fourier duality for compactified Prym fibrations
-DTSTART:20261201T213000Z
-DTEND:20261201T223000Z
-DTSTAMP:20261201T213000Z
-UID:event19583+0@math.princeton.edu
-DESCRIPTION:Speaker: Anne Larsen\, MIT
-LOCATION:Fine Hall 322
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zhouli Xu — Motivic and equivariant generating hypotheses
@@ -146,43 +119,12 @@ DESCRIPTION:Speaker: Nansen Petrosyan\, University of Southampton
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tianyi Zheng — Commensurating actions and the Sierpiński carpet
-  group
-DTSTART:20261201T200000Z
-DTEND:20261201T210000Z
-DTSTAMP:20261201T200000Z
-UID:event19551+0@math.princeton.edu
-DESCRIPTION:Speaker: Tianyi Zheng\, UCSD
-LOCATION:Fine Hall 224
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Qiuyu Ren — Some Constructions of Cosmetic Surgeries
 DTSTART:20261203T213000Z
 DTEND:20261203T223000Z
 DTSTAMP:20261203T213000Z
 UID:event19539+0@math.princeton.edu
 DESCRIPTION:Speaker: Qiuyu Ren\, Stanford University
-LOCATION:Fine Hall 314
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Saket Shah — New examples of hyperholomorphic vector bundles on 
- hyperkähler manifolds and their applications
-DTSTART:20261201T200000Z
-DTEND:20261201T210000Z
-DTSTAMP:20261201T200000Z
-UID:event19502+0@math.princeton.edu
-DESCRIPTION:Speaker: Saket Shah\, U. Michigan
-LOCATION:Fine Hall 314
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Charles Collot — Singularities of the critical wave equation and
-  Keller-Segel system formed by the collision of collapsing solitons at a p
- oint
-DTSTART:20261130T200000Z
-DTEND:20261130T210000Z
-DTSTAMP:20261130T200000Z
-UID:event19469+0@math.princeton.edu
-DESCRIPTION:Speaker: Charles Collot\, Cergy Paris Université
 LOCATION:Fine Hall 314
 END:VEVENT
 END:VCALENDAR
