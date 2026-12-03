@@ -5,6 +5,44 @@ METHOD:PUBLISH
 X-WR-CALNAME:Princeton Math — Speakers & Talks
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:Jan Mazac — Almost periodicity of crystalline measures and beyon
+ d
+DTSTART:20261208T213000Z
+DTEND:20261208T223000Z
+DTSTAMP:20261208T213000Z
+UID:event19623+0@math.princeton.edu
+DESCRIPTION:Speaker: Jan Mazac\, Friedrich-Alexander-Universität Erlangen
+ -Nürnberg
+LOCATION:IAS - Simonyi Hall 101
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thomas Haines — TBA
+DTSTART:20270318T193000Z
+DTEND:20270318T203000Z
+DTSTAMP:20270318T193000Z
+UID:event19622+0@math.princeton.edu
+DESCRIPTION:Speaker: Thomas Haines\, University of Maryland
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hongyi Liu — TBA
+DTSTART:20270324T190000Z
+DTEND:20270324T200000Z
+DTSTAMP:20270324T190000Z
+UID:event19621+0@math.princeton.edu
+DESCRIPTION:Speaker: Hongyi Liu\, UC Irvine
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shouhei Honda — TBA
+DTSTART:20270317T190000Z
+DTEND:20270317T200000Z
+DTSTAMP:20270317T190000Z
+UID:event19620+0@math.princeton.edu
+DESCRIPTION:Speaker: Shouhei Honda\, University of Tokyo
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chao Li — Holomorphicity and sharp systolic estimates for stable
   minimal surfaces
 DTSTART:20261204T211000Z
@@ -25,16 +63,6 @@ DESCRIPTION:Speaker: Matthew Gursky\, University of Notre Dame
 LOCATION:Fine Hall 214
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Kai Xu — Infinity-harmonic functions in the plane and the invers
- e mean curvature flow.
-DTSTART:20261202T200000Z
-DTEND:20261202T210000Z
-DTSTAMP:20261202T200000Z
-UID:event19617+0@math.princeton.edu
-DESCRIPTION:Speaker: Kai Xu\, IAS
-LOCATION:Fine Hall 314
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ashay Burungale — TBA
 DTSTART:20261210T203000Z
 DTEND:20261210T213000Z
@@ -44,32 +72,14 @@ DESCRIPTION:Speaker: Ashay Burungale\, UT Austin
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mihai Cucuringu — TBA
+SUMMARY:Mihai Cucuringu — Spectral methods for clustering signed and dir
+ ected networks\, and heterogeneous group synchronization
 DTSTART:20261209T171000Z
 DTEND:20261209T181000Z
 DTSTAMP:20261209T171000Z
 UID:event19615+0@math.princeton.edu
 DESCRIPTION:Speaker: Mihai Cucuringu\, UCLA
 LOCATION:Fine Hall 214
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Diana Halikias — Data-efficient matrix recovery and operator lea
- rning
-DTSTART:20261202T171000Z
-DTEND:20261202T181000Z
-DTSTAMP:20261202T171000Z
-UID:event19614+0@math.princeton.edu
-DESCRIPTION:Speaker: Diana Halikias\, NYU
-LOCATION:Fine Hall 214
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Jeremy Avigad — The Future of Mathematics
-DTSTART:20261202T213000Z
-DTEND:20261202T223000Z
-DTSTAMP:20261202T213000Z
-UID:event19612+0@math.princeton.edu
-DESCRIPTION:Speaker: Jeremy Avigad\, Carnegie Mellon
-LOCATION:McDonnell Hall A01
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zhenghui Li — C_{st}-conjecture for compactly supported proetale
@@ -101,7 +111,8 @@ DESCRIPTION:Speaker: Zhouli Xu\, UCLA
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Daniel Litt — TBA
+SUMMARY:Daniel Litt — The arithmetic of differential equations and non-a
+ belian period maps
 DTSTART:20261207T203000Z
 DTEND:20261207T213000Z
 DTSTAMP:20261207T203000Z
