@@ -63,7 +63,7 @@ DESCRIPTION:Speaker: Matthew Gursky\, University of Notre Dame
 LOCATION:Fine Hall 214
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ashay Burungale — TBA
+SUMMARY:Ashay Burungale — A Diophantine definition of Z in Q
 DTSTART:20261210T203000Z
 DTEND:20261210T213000Z
 DTSTAMP:20261210T203000Z
@@ -92,25 +92,6 @@ DESCRIPTION:Speaker: Zhenghui Li\, IAS
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Christian Klevdel — Ax-Lindemann for local Shimura varieties
-DTSTART:20261203T203000Z
-DTEND:20261203T213000Z
-DTSTAMP:20261203T203000Z
-UID:event19596+0@math.princeton.edu
-DESCRIPTION:Speaker: Christian Klevdel\, University of California\, San Di
- ego
-LOCATION:Fine Hall 110
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zhouli Xu — Motivic and equivariant generating hypotheses
-DTSTART:20261203T180000Z
-DTEND:20261203T190000Z
-DTSTAMP:20261203T180000Z
-UID:event19580+0@math.princeton.edu
-DESCRIPTION:Speaker: Zhouli Xu\, UCLA
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Daniel Litt — The arithmetic of differential equations and non-a
  belian period maps
 DTSTART:20261207T203000Z
@@ -119,23 +100,5 @@ DTSTAMP:20261207T203000Z
 UID:event19576+0@math.princeton.edu
 DESCRIPTION:Speaker: Daniel Litt\, University of Toronto
 LOCATION:IAS - Simonyi Hall 101
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nansen Petrosyan — The kernel knows
-DTSTART:20261203T153000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T153000Z
-UID:event19572+0@math.princeton.edu
-DESCRIPTION:Speaker: Nansen Petrosyan\, University of Southampton
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Qiuyu Ren — Some Constructions of Cosmetic Surgeries
-DTSTART:20261203T213000Z
-DTEND:20261203T223000Z
-DTSTAMP:20261203T213000Z
-UID:event19539+0@math.princeton.edu
-DESCRIPTION:Speaker: Qiuyu Ren\, Stanford University
-LOCATION:Fine Hall 314
 END:VEVENT
 END:VCALENDAR
