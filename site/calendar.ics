@@ -43,26 +43,6 @@ DESCRIPTION:Speaker: Shouhei Honda\, University of Tokyo
 LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chao Li — Holomorphicity and sharp systolic estimates for stable
-  minimal surfaces
-DTSTART:20261204T211000Z
-DTEND:20261204T220000Z
-DTSTAMP:20261204T211000Z
-UID:event19619+0@math.princeton.edu
-DESCRIPTION:Speaker: Chao Li\, NYU
-LOCATION:Fine Hall 214
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Matthew Gursky — A spectral invariant of Poincare-Einstein manif
- olds and applications to curvature estimates in dimension four.
-DTSTART:20261204T200000Z
-DTEND:20261204T210000Z
-DTSTAMP:20261204T200000Z
-UID:event19618+0@math.princeton.edu
-DESCRIPTION:Speaker: Matthew Gursky\, University of Notre Dame
-LOCATION:Fine Hall 214
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ashay Burungale — A Diophantine definition of Z in Q
 DTSTART:20261210T203000Z
 DTEND:20261210T213000Z
