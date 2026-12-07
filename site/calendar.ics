@@ -5,6 +5,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Princeton Math — Speakers & Talks
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:Alex de Faveri — TBA
+DTSTART:20270401T193000Z
+DTEND:20270401T203000Z
+DTSTAMP:20270401T193000Z
+UID:event19624+0@math.princeton.edu
+DESCRIPTION:Speaker: Alex de Faveri\, EPFL
+LOCATION:IAS - Simonyi Hall 101
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jan Mazac — Almost periodicity of crystalline measures and beyon
  d
 DTSTART:20261208T213000Z
