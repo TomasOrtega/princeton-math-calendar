@@ -80,14 +80,4 @@ UID:event19607+0@math.princeton.edu
 DESCRIPTION:Speaker: Zhenghui Li\, IAS
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Daniel Litt — The arithmetic of differential equations and non-a
- belian period maps
-DTSTART:20261207T203000Z
-DTEND:20261207T213000Z
-DTSTAMP:20261207T203000Z
-UID:event19576+0@math.princeton.edu
-DESCRIPTION:Speaker: Daniel Litt\, University of Toronto
-LOCATION:IAS - Simonyi Hall 101
-END:VEVENT
 END:VCALENDAR
