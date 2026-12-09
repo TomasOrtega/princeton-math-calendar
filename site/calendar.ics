@@ -14,17 +14,6 @@ DESCRIPTION:Speaker: Alex de Faveri\, EPFL
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Jan Mazac — Almost periodicity of crystalline measures and beyon
- d
-DTSTART:20261208T213000Z
-DTEND:20261208T223000Z
-DTSTAMP:20261208T213000Z
-UID:event19623+0@math.princeton.edu
-DESCRIPTION:Speaker: Jan Mazac\, Friedrich-Alexander-Universität Erlangen
- -Nürnberg
-LOCATION:IAS - Simonyi Hall 101
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Thomas Haines — TBA
 DTSTART:20270318T193000Z
 DTEND:20270318T203000Z
