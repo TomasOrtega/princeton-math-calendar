@@ -68,16 +68,6 @@ DESCRIPTION:Speaker: Ashay Burungale\, UT Austin
 LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mihai Cucuringu — Spectral methods for clustering signed and dir
- ected networks\, and heterogeneous group synchronization
-DTSTART:20261209T171000Z
-DTEND:20261209T181000Z
-DTSTAMP:20261209T171000Z
-UID:event19615+0@math.princeton.edu
-DESCRIPTION:Speaker: Mihai Cucuringu\, UCLA
-LOCATION:Fine Hall 214
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Zhenghui Li — C_{st}-conjecture for compactly supported proetale
   cohomology
 DTSTART:20261214T203000Z
