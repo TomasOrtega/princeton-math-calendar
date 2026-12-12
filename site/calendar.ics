@@ -5,6 +5,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Princeton Math — Speakers & Talks
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:Dean Lin — On Iwasawa mu invaraints of elliptic curves
+DTSTART:20261217T203000Z
+DTEND:20261217T213000Z
+DTSTAMP:20261217T203000Z
+UID:event19627+0@math.princeton.edu
+DESCRIPTION:Speaker: Dean Lin\, Umass Amherst
+LOCATION:IAS - Simonyi Hall 101
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tom Bachmann — TBA
 DTSTART:20270315T193000Z
 DTEND:20270315T203000Z
@@ -57,15 +66,6 @@ DTSTAMP:20270317T190000Z
 UID:event19620+0@math.princeton.edu
 DESCRIPTION:Speaker: Shouhei Honda\, University of Tokyo
 LOCATION:TBD
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ashay Burungale — A Diophantine definition of Z in Q
-DTSTART:20261210T203000Z
-DTEND:20261210T213000Z
-DTSTAMP:20261210T203000Z
-UID:event19616+0@math.princeton.edu
-DESCRIPTION:Speaker: Ashay Burungale\, UT Austin
-LOCATION:IAS - Simonyi Hall 101
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zhenghui Li — C_{st}-conjecture for compactly supported proetale
